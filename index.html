@@ -1,0 +1,689 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Eighteeth | Premium Dental Innovations</title>
+    <meta name="description"
+        content="Discover advanced endodontic equipment, curing lights, and imaging systems from Eighteeth. Elevate your dental practice with precision.">
+
+    <!-- Google Fonts: Inter -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap"
+        rel="stylesheet">
+
+    <!-- Boxicons for Icons -->
+    <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+    <!-- Notification Toast -->
+    <div id="toast" class="toast">
+        <i class='bx bx-check-circle'></i>
+        <span id="toast-message">Item added to cart</span>
+    </div>
+
+    <!-- Header / Navbar -->
+    <header class="header" id="header">
+        <div class="container nav-container">
+            <a href="#" class="logo">
+                EIGHTEETH PAKISTAN
+            </a>
+
+            <nav class="navbar" id="navbar">
+                <ul class="nav-list">
+                    <li><a href="#home" class="nav-link active">Home</a></li>
+                    <li><a href="#products" class="nav-link">Products</a></li>
+                    <li><a href="#categories" class="nav-link">Categories</a></li>
+                    <li><a href="#about" class="nav-link">About Us</a></li>
+                </ul>
+            </nav>
+
+            <div class="nav-actions">
+                <div class="cart-icon" id="cart-icon">
+                    <i class='bx bx-shopping-bag'></i>
+                    <span class="cart-badge" id="cart-badge">0</span>
+                </div>
+                <div class="menu-toggle" id="menu-toggle">
+                    <i class='bx bx-menu'></i>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section class="hero" id="home">
+            <div class="hero-bg-overlay"></div>
+            <div class="container hero-container">
+                <div class="hero-content scroll-reveal">
+                    <span class="subtitle">Next-Generation Dentistry</span>
+                    <h1 class="title">Precision In Every <span class="highlight">Procedure</span></h1>
+                    <p class="description">
+                        Empowering dental professionals worldwide with cutting-edge endodontic motors, innovative
+                        imaging, and high-performance equipment.
+                    </p>
+                    <div class="hero-btns">
+                        <a href="#products" class="btn btn-primary">Shop Now</a>
+                        <a href="#about" class="btn btn-secondary">Discover Technology</a>
+                    </div>
+                </div>
+                <div class="hero-image scroll-reveal delay-1">
+                    <div class="hero-slider-container">
+                        <div class="hero-slider-track">
+                            <img src="assets/products/finscan.jpg" alt="Finscan CBCT System 1">
+                            <img src="assets/products/finscan.jpg" alt="Finscan CBCT System 2">
+                            <img src="assets/products/finscan.jpg" alt="Finscan CBCT System 3">
+                            <img src="assets/products/finscan.jpg" alt="Finscan CBCT System 4">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Features / Trust Bar -->
+        <section class="trust-features">
+            <div class="container features-grid">
+                <div class="feature-item scroll-reveal delay-1">
+                    <div class="feature-icon"><i class='bx bx-shield-alt-2'></i></div>
+                    <h3>Global Standard</h3>
+                    <p>Trusted in over 150 countries</p>
+                </div>
+                <div class="feature-item scroll-reveal delay-2">
+                    <div class="feature-icon"><i class='bx bx-chip'></i></div>
+                    <h3>Smart Tech</h3>
+                    <p>Advanced microprocessor control</p>
+                </div>
+                <div class="feature-item scroll-reveal delay-3">
+                    <div class="feature-icon"><i class='bx bx-award'></i></div>
+                    <h3>Premium Quality</h3>
+                    <p>Rigorous clinical testing</p>
+                </div>
+                <div class="feature-item scroll-reveal delay-4">
+                    <div class="feature-icon"><i class='bx bx-support'></i></div>
+                    <h3>24/7 Support</h3>
+                    <p>Dedicated technical assistance</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Animated Stats Counter Section -->
+        <section class="stats-section section" id="stats">
+            <div class="container stats-grid">
+                <div class="stat-item scroll-reveal">
+                    <h2 class="stat-number" data-target="15">0</h2>
+                    <span class="stat-label">Years of Experience</span>
+                </div>
+                <div class="stat-item scroll-reveal delay-1">
+                    <h2 class="stat-number" data-target="50">0</h2>
+                    <span class="stat-label">Global Partners</span>
+                </div>
+                <div class="stat-item scroll-reveal delay-2">
+                    <h2 class="stat-number" data-target="150">0</h2>
+                    <span class="stat-label">Countries Served</span>
+                </div>
+                <div class="stat-item scroll-reveal delay-3">
+                    <h2 class="stat-number" data-target="10000">0</h2>
+                    <span class="stat-label">Happy Dentists</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- Featured Products -->
+        <section class="products section" id="products">
+            <div class="container">
+                <div class="section-title scroll-reveal">
+                    <h2>Featured <span class="highlight">Innovations</span></h2>
+                    <p>Explore our best-selling dental equipment designed for uncompromising accuracy.</p>
+                </div>
+
+                <div class="category-filters scroll-reveal">
+                    <button class="filter-btn active" data-filter="all">All</button>
+                    <button class="filter-btn" data-filter="endodontics">Endodontics</button>
+                    <button class="filter-btn" data-filter="restoration">Restoration</button>
+                    <button class="filter-btn" data-filter="obturation">Obturation</button>
+                    <button class="filter-btn" data-filter="imaging">Imaging</button>
+                    <button class="filter-btn" data-filter="magnification">Magnification</button>
+                    <button class="filter-btn" data-filter="hygiene">Hygiene</button>
+                </div>
+
+                <div class="product-grid" id="product-grid">
+                    <!-- Product 1 -->
+                    <div class="product-card scroll-reveal" data-category="endodontics">
+                        <div class="product-img-wrapper">
+                            <span class="badge new-badge">New</span>
+                            <img src="assets/products/e-connect-pro.jpg" alt="E-Connect Pro Endomotor"
+                                class="product-img">
+                            <div class="product-actions-overlay">
+                                <button class="btn-icon view-specs-btn" data-product-id="e-connect-pro"
+                                    aria-label="View Specs"><i class='bx bx-show'></i></button>
+                            </div>
+                        </div>
+                        <div class="product-info">
+                            <span class="product-category">Endodontics</span>
+                            <h3 class="product-title">E-Connect Pro Endomotor</h3>
+                            <div class="current-price">$650.00</div>
+                            <button class="btn btn-outline add-to-cart-btn" data-product="E-Connect Pro">Add to
+                                Cart</button>
+                        </div>
+                    </div>
+
+                    <!-- Product 2 -->
+                    <div class="product-card scroll-reveal" data-category="restoration">
+                        <div class="product-img-wrapper">
+                            <span class="badge bestseller-badge">Best Seller</span>
+                            <img src="assets/products/curing-pen.jpg" alt="Ultra-Fast Curing Pen" class="product-img">
+                            <div class="product-actions-overlay">
+                                <button class="btn-icon view-specs-btn" data-product-id="curing-pen"
+                                    aria-label="View Specs"><i class='bx bx-show'></i></button>
+                            </div>
+                        </div>
+                        <div class="product-info">
+                            <span class="product-category">Restoration</span>
+                            <h3 class="product-title">Ultra-Fast Curing Pen</h3>
+                            <div class="current-price">$199.00</div>
+                            <button class="btn btn-outline add-to-cart-btn" data-product="Curing Pen">Add to
+                                Cart</button>
+                        </div>
+                    </div>
+
+                    <!-- Product 3 -->
+                    <div class="product-card scroll-reveal" data-category="endodontics">
+                        <div class="product-img-wrapper">
+                            <img src="assets/products/media__1771995837420.jpg" alt="E-Pex Pro Apex Locator"
+                                class="product-img carousel-img">
+                            <img src="assets/products/media__1771995837450.jpg" alt="E-Pex Pro Apex Locator"
+                                class="product-img carousel-img">
+                            <img src="assets/products/media__1771995837534.jpg" alt="E-Pex Pro Apex Locator"
+                                class="product-img carousel-img">
+                            <div class="product-actions-overlay">
+                                <button class="btn-icon view-specs-btn" data-product-id="e-pex-pro"
+                                    aria-label="View Specs"><i class='bx bx-show'></i></button>
+                            </div>
+                        </div>
+                        <div class="product-info">
+                            <span class="product-category">Endodontics</span>
+                            <h3 class="product-title">E-Pex Pro Apex Locator</h3>
+                            <div class="current-price">$320.00</div>
+                            <button class="btn btn-outline add-to-cart-btn" data-product="E-Pex Pro">Add to
+                                Cart</button>
+                        </div>
+                    </div>
+
+                    <!-- Product 4 -->
+                    <div class="product-card scroll-reveal" data-category="magnification">
+                        <div class="product-img-wrapper">
+                            <img src="assets/products/brilliance-loupes.jpg" alt="Brilliance Loupes 3.5x"
+                                class="product-img">
+                            <div class="product-actions-overlay">
+                                <button class="btn-icon view-specs-btn" data-product-id="brilliance-loupes"
+                                    aria-label="View Specs"><i class='bx bx-show'></i></button>
+                            </div>
+                        </div>
+                        <div class="product-info">
+                            <span class="product-category">Magnification</span>
+                            <h3 class="product-title">Brilliance Loupes 3.5x</h3>
+                            <div class="current-price">$450.00</div>
+                            <button class="btn btn-outline add-to-cart-btn" data-product="Brilliance Loupes">Add to
+                                Cart</button>
+                        </div>
+                    </div>
+
+                    <!-- Product 5 -->
+                    <div class="product-card scroll-reveal" data-category="endodontics">
+                        <div class="product-img-wrapper">
+                            <img src="assets/products/e-xtreme.jpg" alt="E-Xtreme Endomotor" class="product-img">
+                            <div class="product-actions-overlay">
+                                <button class="btn-icon view-specs-btn" data-product-id="e-xtreme"
+                                    aria-label="View Specs"><i class='bx bx-show'></i></button>
+                            </div>
+                        </div>
+                        <div class="product-info">
+                            <span class="product-category">Endodontics</span>
+                            <h3 class="product-title">E-Xtreme Endomotor</h3>
+                            <div class="current-price">$599.00</div>
+                            <button class="btn btn-outline add-to-cart-btn" data-product="E-Xtreme">Add to Cart</button>
+                        </div>
+                    </div>
+
+                    <!-- Product 6 -->
+                    <div class="product-card scroll-reveal" data-category="endodontics">
+                        <div class="product-img-wrapper">
+                            <img src="assets/products/e-connect-s.jpg" alt="E-Connect S" class="product-img">
+                            <div class="product-actions-overlay">
+                                <button class="btn-icon view-specs-btn" data-product-id="e-connect-s"
+                                    aria-label="View Specs"><i class='bx bx-show'></i></button>
+                            </div>
+                        </div>
+                        <div class="product-info">
+                            <span class="product-category">Endodontics</span>
+                            <h3 class="product-title">E-Connect S Endomotor</h3>
+                            <div class="current-price">$620.00</div>
+                            <button class="btn btn-outline add-to-cart-btn" data-product="E-Connect S">Add to
+                                Cart</button>
+                        </div>
+                    </div>
+
+                    <!-- Product 7 -->
+                    <div class="product-card scroll-reveal" data-category="endodontics">
+                        <div class="product-img-wrapper">
+                            <img src="assets/products/e-value.jpg" alt="E-Value" class="product-img">
+                            <div class="product-actions-overlay">
+                                <button class="btn-icon view-specs-btn" data-product-id="e-value"
+                                    aria-label="View Specs"><i class='bx bx-show'></i></button>
+                            </div>
+                        </div>
+                        <div class="product-info">
+                            <span class="product-category">Endodontics</span>
+                            <h3 class="product-title">E-Value E Endomotor</h3>
+                            <div class="current-price">$499.00</div>
+                            <button class="btn btn-outline add-to-cart-btn" data-product="E-Value">Add to Cart</button>
+                        </div>
+                    </div>
+
+                    <!-- Product 8 -->
+                    <div class="product-card scroll-reveal" data-category="endodontics">
+                        <div class="product-img-wrapper">
+                            <img src="assets/products/findpex.jpg" alt="FindPex" class="product-img">
+                            <div class="product-actions-overlay">
+                                <button class="btn-icon view-specs-btn" data-product-id="findpex"
+                                    aria-label="View Specs"><i class='bx bx-show'></i></button>
+                            </div>
+                        </div>
+                        <div class="product-info">
+                            <span class="product-category">Endodontics</span>
+                            <h3 class="product-title">FindPex Apex Locator</h3>
+                            <div class="current-price">$250.00</div>
+                            <button class="btn btn-outline add-to-cart-btn" data-product="FindPex">Add to Cart</button>
+                        </div>
+                    </div>
+
+                    <!-- Product 9 -->
+                    <div class="product-card scroll-reveal" data-category="endodontics">
+                        <div class="product-img-wrapper">
+                            <img src="assets/products/airpex.jpg" alt="AirPex" class="product-img">
+                            <div class="product-actions-overlay">
+                                <button class="btn-icon view-specs-btn" data-product-id="airpex"
+                                    aria-label="View Specs"><i class='bx bx-show'></i></button>
+                            </div>
+                        </div>
+                        <div class="product-info">
+                            <span class="product-category">Endodontics</span>
+                            <h3 class="product-title">AirPex Apex Locator</h3>
+                            <div class="current-price">$280.00</div>
+                            <button class="btn btn-outline add-to-cart-btn" data-product="AirPex">Add to Cart</button>
+                        </div>
+                    </div>
+
+                    <!-- Product 10 -->
+                    <div class="product-card scroll-reveal" data-category="obturation">
+                        <div class="product-img-wrapper">
+                            <img src="assets/products/fast-pack.jpg" alt="Fast-Pack" class="product-img">
+                            <div class="product-actions-overlay">
+                                <button class="btn-icon view-specs-btn" data-product-id="fast-pack"
+                                    aria-label="View Specs"><i class='bx bx-show'></i></button>
+                            </div>
+                        </div>
+                        <div class="product-info">
+                            <span class="product-category">Obturation</span>
+                            <h3 class="product-title">Fast-Pack Down-Pack</h3>
+                            <div class="current-price">$450.00</div>
+                            <button class="btn btn-outline add-to-cart-btn" data-product="Fast-Pack">Add to
+                                Cart</button>
+                        </div>
+                    </div>
+
+                    <!-- Product 11 -->
+                    <div class="product-card scroll-reveal" data-category="obturation">
+                        <div class="product-img-wrapper">
+                            <img src="assets/products/fast-fill.jpg" alt="Fast-Fill" class="product-img">
+                            <div class="product-actions-overlay">
+                                <button class="btn-icon view-specs-btn" data-product-id="fast-fill"
+                                    aria-label="View Specs"><i class='bx bx-show'></i></button>
+                            </div>
+                        </div>
+                        <div class="product-info">
+                            <span class="product-category">Obturation</span>
+                            <h3 class="product-title">Fast-Fill 3D Back-Fill</h3>
+                            <div class="current-price">$850.00</div>
+                            <button class="btn btn-outline add-to-cart-btn" data-product="Fast-Fill">Add to
+                                Cart</button>
+                        </div>
+                    </div>
+
+                    <!-- Product 12 -->
+                    <div class="product-card scroll-reveal" data-category="obturation">
+                        <div class="product-img-wrapper">
+                            <img src="assets/products/space-pack.jpg" alt="Space-Pack" class="product-img">
+                            <div class="product-actions-overlay">
+                                <button class="btn-icon view-specs-btn" data-product-id="space-pack"
+                                    aria-label="View Specs"><i class='bx bx-show'></i></button>
+                            </div>
+                        </div>
+                        <div class="product-info">
+                            <span class="product-category">Obturation</span>
+                            <h3 class="product-title">Space-Pack Obturation</h3>
+                            <div class="current-price">$550.00</div>
+                            <button class="btn btn-outline add-to-cart-btn" data-product="Space-Pack">Add to
+                                Cart</button>
+                        </div>
+                    </div>
+
+                    <!-- Product 13 -->
+                    <div class="product-card scroll-reveal" data-category="imaging">
+                        <div class="product-img-wrapper">
+                            <img src="assets/products/hyperlight.jpg" alt="HyperLight" class="product-img">
+                            <div class="product-actions-overlay">
+                                <button class="btn-icon view-specs-btn" data-product-id="hyperlight"
+                                    aria-label="View Specs"><i class='bx bx-show'></i></button>
+                            </div>
+                        </div>
+                        <div class="product-info">
+                            <span class="product-category">Imaging</span>
+                            <h3 class="product-title">HyperLight X-Ray Unit</h3>
+                            <div class="current-price">$1,800.00</div>
+                            <button class="btn btn-outline add-to-cart-btn" data-product="HyperLight">Add to
+                                Cart</button>
+                        </div>
+                    </div>
+
+                    <!-- Product 14 -->
+                    <div class="product-card scroll-reveal" data-category="imaging">
+                        <div class="product-img-wrapper">
+                            <img src="assets/products/nanopix.jpg" alt="NanoPix" class="product-img">
+                            <div class="product-actions-overlay">
+                                <button class="btn-icon view-specs-btn" data-product-id="nanopix"
+                                    aria-label="View Specs"><i class='bx bx-show'></i></button>
+                            </div>
+                        </div>
+                        <div class="product-info">
+                            <span class="product-category">Imaging</span>
+                            <h3 class="product-title">NanoPix Digital Sensor</h3>
+                            <div class="current-price">$1,200.00</div>
+                            <button class="btn btn-outline add-to-cart-btn" data-product="NanoPix">Add to Cart</button>
+                        </div>
+                    </div>
+
+                    <!-- Product 15 -->
+                    <div class="product-card scroll-reveal" data-category="imaging">
+                        <div class="product-img-wrapper">
+                            <img src="assets/products/helios-600.jpg" alt="Helios 600" class="product-img">
+                            <div class="product-actions-overlay">
+                                <button class="btn-icon view-specs-btn" data-product-id="helios-600"
+                                    aria-label="View Specs"><i class='bx bx-show'></i></button>
+                            </div>
+                        </div>
+                        <div class="product-info">
+                            <span class="product-category">Imaging</span>
+                            <h3 class="product-title">Helios 600 Scanner</h3>
+                            <div class="current-price">$3,500.00</div>
+                            <button class="btn btn-outline add-to-cart-btn" data-product="Helios 600">Add to
+                                Cart</button>
+                        </div>
+                    </div>
+
+                    <!-- Product 16 -->
+                    <div class="product-card scroll-reveal" data-category="imaging">
+                        <div class="product-img-wrapper">
+                            <img src="assets/products/finscan.jpg" alt="FinScan F350" class="product-img">
+                            <div class="product-actions-overlay">
+                                <button class="btn-icon view-specs-btn" data-product-id="finscan"
+                                    aria-label="View Specs"><i class='bx bx-show'></i></button>
+                            </div>
+                        </div>
+                        <div class="product-info">
+                            <span class="product-category">Imaging</span>
+                            <h3 class="product-title">FinScan F350 CBCT</h3>
+                            <div class="current-price">$15,000.00</div>
+                            <button class="btn btn-outline add-to-cart-btn" data-product="FinScan">Add to Cart</button>
+                        </div>
+                    </div>
+
+                    <!-- Product 17: E-Sanit -->
+                    <div class="product-card scroll-reveal" data-category="hygiene">
+                        <div class="product-img-wrapper">
+                            <span class="badge new-badge">New</span>
+                            <img src="assets/products/E-Sanit01.jpg" alt="E-Sanit Steam Sterilizer"
+                                onerror="this.src='curing_pen_1771956194851.png'" class="product-img">
+                            <div class="product-actions-overlay">
+                                <button class="btn-icon view-specs-btn" data-product-id="e-sanit"
+                                    aria-label="View Specs"><i class='bx bx-show'></i></button>
+                            </div>
+                        </div>
+                        <div class="product-info">
+                            <span class="product-category">Hygiene</span>
+                            <h3 class="product-title">E-Sanit Steam Sterilizer</h3>
+                            <div class="current-price">$2,500.00</div>
+                            <button class="btn btn-outline add-to-cart-btn" data-product="E-Sanit">Add to Cart</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="view-all-wrapper">
+                    <a href="#" class="btn btn-secondary">View All Products <i class='bx bx-right-arrow-alt'></i></a>
+                </div>
+            </div>
+        </section>
+        <!-- Brand / Certification Marquee -->
+        <div class="marquee-section">
+            <div class="marquee-content">
+                <span><i class='bx bx-check-shield'></i> FDA Approved</span>
+                <span><i class='bx bx-certification'></i> ISO 13485 Certified</span>
+                <span><i class='bx bx-world'></i> Top Global Brand</span>
+                <span><i class='bx bx-award'></i> Award-Winning Design</span>
+                <span><i class='bx bx-shield-plus'></i> 2-Year Warranty</span>
+                <!-- Duplicate for seamless scroll -->
+                <span><i class='bx bx-check-shield'></i> FDA Approved</span>
+                <span><i class='bx bx-certification'></i> ISO 13485 Certified</span>
+                <span><i class='bx bx-world'></i> Top Global Brand</span>
+                <span><i class='bx bx-award'></i> Award-Winning Design</span>
+                <span><i class='bx bx-shield-plus'></i> 2-Year Warranty</span>
+            </div>
+        </div>
+
+        <!-- Testimonials Section -->
+        <section class="testimonials section bg-light" id="testimonials">
+            <div class="container">
+                <div class="section-title scroll-reveal">
+                    <h2>What Dentists <span class="highlight">Say</span></h2>
+                    <p>Trusted by professionals worldwide for unmatched precision and reliability.</p>
+                </div>
+
+                <div class="testimonials-grid">
+                    <div class="testimonial-card scroll-reveal">
+                        <div class="quote-icon"><i class='bx bxs-quote-left'></i></div>
+                        <p class="testimonial-text">"Eighteeth's endomotors have completely changed my workflow. The
+                            E-Connect Pro is incredibly precise and easy to use."</p>
+                        <div class="testimonial-author">
+                            <div class="author-avatar"><i class='bx bxs-user-circle'></i></div>
+                            <div>
+                                <h4>Dr. Sarah Jenkins</h4>
+                                <span>Endodontist, NY</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="testimonial-card scroll-reveal delay-1">
+                        <div class="quote-icon"><i class='bx bxs-quote-left'></i></div>
+                        <p class="testimonial-text">"The NanoPix sensor provides crystal clear images. It's the best
+                            investment we've made for our clinic this year."</p>
+                        <div class="testimonial-author">
+                            <div class="author-avatar"><i class='bx bxs-user-circle'></i></div>
+                            <div>
+                                <h4>Dr. Michael Chang</h4>
+                                <span>General Dentist, CA</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="testimonial-card scroll-reveal delay-2">
+                        <div class="quote-icon"><i class='bx bxs-quote-left'></i></div>
+                        <p class="testimonial-text">"Fast, reliable, and exactly what we needed. Their customer service
+                            is also top-notch, always ready to help."</p>
+                        <div class="testimonial-author">
+                            <div class="author-avatar"><i class='bx bxs-user-circle'></i></div>
+                            <div>
+                                <h4>Dr. Emily Roberts</h4>
+                                <span>Orthodontist, UK</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- CTA Section -->
+        <section class="cta-banner scroll-reveal">
+            <div class="container cta-container">
+                <div class="cta-content">
+                    <h2>Upgrade Your Clinic Today</h2>
+                    <p>Join thousands of dentists who have revolutionized their practice with our equipment.</p>
+                </div>
+                <div class="cta-action">
+                    <a href="#contact" class="btn btn-primary btn-large">Request a Demo</a>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer-container">
+            <div class="footer-col brand-col">
+                <a href="#" class="logo footer-logo">
+                    EIGHTEETH PAKISTAN
+                </a>
+                <p>Innovative dental solutions for a perfect smile. High-quality equipment crafted for precision,
+                    reliability, and ease of use.</p>
+                <div class="social-links">
+                    <a href="#"><i class='bx bxl-facebook'></i></a>
+                    <a href="#"><i class='bx bxl-twitter'></i></a>
+                    <a href="#"><i class='bx bxl-instagram'></i></a>
+                    <a href="#"><i class='bx bxl-linkedin'></i></a>
+                </div>
+            </div>
+
+            <div class="footer-col">
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#products">Shop</a></li>
+                    <li><a href="#about">About Us</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-col">
+                <h4>Categories</h4>
+                <ul>
+                    <li><a href="#">Endodontics</a></li>
+                    <li><a href="#">Restoration</a></li>
+                    <li><a href="#">Hygiene</a></li>
+                    <li><a href="#">Imaging</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-col">
+                <h4>Newsletter</h4>
+                <p>Subscribe for updates and exclusive offers.</p>
+                <form class="newsletter-form">
+                    <input type="email" placeholder="Email Address" required>
+                    <button type="submit"><i class='bx bx-send'></i></button>
+                </form>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <div class="container">
+                <p>&copy; 2026 Eighteeth Dental Clone. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Product Specs Modal -->
+    <div id="specs-modal" class="modal">
+        <div class="modal-content">
+            <span class="close-modal">&times;</span>
+            <div class="modal-header">
+                <p id="modal-category">Category</p>
+                <h2 id="modal-title">Product Name</h2>
+            </div>
+            <table class="specs-table">
+                <tbody id="specs-table-body">
+                    <!-- Specs injected here via JS -->
+                </tbody>
+            </table>
+        </div>
+    </div>
+
+    <!-- Checkout Modal -->
+    <div id="checkout-modal" class="modal">
+        <div class="modal-content checkout-modal-content">
+            <span class="close-modal" id="close-checkout-modal">&times;</span>
+            <div class="modal-header">
+                <h2 style="color: var(--primary); margin-bottom: 0.5rem;">Checkout</h2>
+                <p style="color: var(--text-light); font-size: 0.875rem;">Please enter your details to complete the
+                    order.</p>
+            </div>
+            <form id="checkout-form" class="checkout-form">
+                <div class="form-group">
+                    <label for="c-name">Full Name</label>
+                    <input type="text" id="c-name" required placeholder="John Doe">
+                </div>
+                <div class="form-group">
+                    <label for="c-email">Email Address</label>
+                    <input type="email" id="c-email" required placeholder="john@example.com">
+                </div>
+                <div class="form-group">
+                    <label for="c-phone">Phone Number</label>
+                    <input type="tel" id="c-phone" required placeholder="+1 234 567 8900">
+                </div>
+                <div class="form-group">
+                    <label for="c-address">Delivery Address</label>
+                    <textarea id="c-address" required placeholder="123 Main St, City, Country" rows="3"></textarea>
+                </div>
+                <button type="submit" class="btn btn-primary btn-large" style="width: 100%; margin-top: 1rem;">Place
+                    Order</button>
+            </form>
+        </div>
+    </div>
+
+    <!-- Right Sliding Cart Drawer -->
+    <div class="cart-overlay" id="cart-overlay"></div>
+    <div class="cart-drawer" id="cart-drawer">
+        <div class="cart-header">
+            <h2>Your Cart</h2>
+            <button class="close-cart" id="close-cart"><i class='bx bx-x'></i></button>
+        </div>
+
+        <div class="cart-items" id="cart-items-container">
+            <!-- Items injected via JS -->
+            <div class="empty-cart-msg">Your cart is empty.</div>
+        </div>
+
+        <div class="cart-footer">
+            <div class="cart-summary">
+                <span>Subtotal</span>
+                <span id="cart-total" class="cart-total">$0.00</span>
+            </div>
+            <p class="tax-note">Taxes and shipping calculated at checkout</p>
+            <button class="btn btn-primary btn-checkout" id="checkout-btn">Checkout Now</button>
+            <button class="btn btn-outline" id="continue-shopping">Continue Shopping</button>
+        </div>
+    </div>
+
+    <!-- Floating WhatsApp Button -->
+    <a href="https://wa.me/1234567890" class="floating-whatsapp" target="_blank" aria-label="Chat with us on WhatsApp">
+        <i class='bx bxl-whatsapp'></i>
+        <span class="whatsapp-tooltip">Chat with us!</span>
+    </a>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

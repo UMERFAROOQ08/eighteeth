@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Product Details | Eighteeth</title>
+    <!-- Google Fonts: Inter -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap"
+        rel="stylesheet">
+    <!-- Boxicons for Icons -->
+    <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+    <!-- Notification Toast -->
+    <div id="toast" class="toast">
+        <i class='bx bx-check-circle'></i>
+        <span id="toast-message">Item added to cart</span>
+    </div>
+
+    <!-- Header / Navbar -->
+    <header class="header" id="header">
+        <div class="container nav-container">
+            <a href="index.html" class="logo">
+                EIGHTEETH PAKISTAN
+            </a>
+
+            <nav class="navbar" id="navbar">
+                <ul class="nav-list">
+                    <li><a href="index.html#home" class="nav-link">Home</a></li>
+                    <li><a href="index.html#products" class="nav-link">Products</a></li>
+                    <li><a href="index.html#categories" class="nav-link">Categories</a></li>
+                    <li><a href="index.html#about" class="nav-link">About Us</a></li>
+                </ul>
+            </nav>
+
+            <div class="nav-actions">
+                <div class="cart-icon" id="cart-icon">
+                    <i class='bx bx-shopping-bag'></i>
+                    <span class="cart-badge" id="cart-badge">0</span>
+                </div>
+                <div class="menu-toggle" id="menu-toggle">
+                    <i class='bx bx-menu'></i>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <section class="product-details-section section" id="product-details">
+            <div class="container">
+                <div class="breadcrumb-container">
+                    <a href="index.html"><i class='bx bx-home'></i> Home</a>
+                    <i class='bx bx-chevron-right'></i>
+                    <a href="index.html#products">Products</a>
+                    <i class='bx bx-chevron-right'></i>
+                    <span id="breadcrumb-current-product">Loading...</span>
+                </div>
+
+                <div class="product-details-layout">
+                    <!-- Image Gallery -->
+                    <div class="product-gallery">
+                        <div class="main-image-container">
+                            <img src="" alt="Product Image" id="main-product-image">
+                        </div>
+                        <div class="thumbnail-container" id="thumbnail-container">
+                            <!-- Thumbnails injected via JS -->
+                        </div>
+                    </div>
+
+                    <!-- Product Info -->
+                    <div class="product-info-panel">
+                        <span class="category-tag" id="detail-category">Category</span>
+                        <h1 class="detail-title" id="detail-title">Loading...</h1>
+                        <div class="detail-price" id="detail-price">$0.00</div>
+
+                        <p class="detail-description" id="detail-description">
+                            Experience premium precision and unparalleled performance with this advanced dental solution
+                            designed for professionals.
+                        </p>
+
+                        <div class="action-row">
+                            <div class="qty-control-detail">
+                                <button class="qty-btn minus" id="detail-qty-minus">-</button>
+                                <input type="number" value="1" min="1" class="qty-input" id="detail-qty-input">
+                                <button class="qty-btn plus" id="detail-qty-plus">+</button>
+                            </div>
+                            <button class="btn btn-primary detail-add-cart-btn" id="detail-add-cart-btn">Add to
+                                Cart</button>
+                        </div>
+
+                        <!-- Specifications section -->
+                        <div class="specs-section">
+                            <h3>Technical Specifications</h3>
+                            <table class="detail-specs-table">
+                                <tbody id="detail-specs-body">
+                                    <!-- Specs injected via JS -->
+                                </tbody>
+                            </table>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer-container">
+            <div class="footer-col brand-col">
+                <a href="index.html" class="logo footer-logo">
+                    EIGHTEETH PAKISTAN
+                </a>
+                <p>Innovative dental solutions for a perfect smile. High-quality equipment crafted for precision,
+                    reliability, and ease of use.</p>
+                <div class="social-links">
+                    <a href="#"><i class='bx bxl-facebook'></i></a>
+                    <a href="#"><i class='bx bxl-twitter'></i></a>
+                    <a href="#"><i class='bx bxl-instagram'></i></a>
+                    <a href="#"><i class='bx bxl-linkedin'></i></a>
+                </div>
+            </div>
+
+            <div class="footer-col">
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a href="index.html#home">Home</a></li>
+                    <li><a href="index.html#products">Shop</a></li>
+                    <li><a href="index.html#about">About Us</a></li>
+                    <li><a href="index.html#contact">Contact</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-col">
+                <h4>Categories</h4>
+                <ul>
+                    <li><a href="#">Endodontics</a></li>
+                    <li><a href="#">Restoration</a></li>
+                    <li><a href="#">Hygiene</a></li>
+                    <li><a href="#">Imaging</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-col">
+                <h4>Newsletter</h4>
+                <p>Subscribe for updates and exclusive offers.</p>
+                <form class="newsletter-form">
+                    <input type="email" placeholder="Email Address" required>
+                    <button type="submit"><i class='bx bx-send'></i></button>
+                </form>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <div class="container">
+                <p>&copy; 2026 Eighteeth Dental Clone. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Checkout Modal -->
+    <div id="checkout-modal" class="modal">
+        <div class="modal-content checkout-modal-content">
+            <span class="close-modal" id="close-checkout-modal">&times;</span>
+            <div class="modal-header">
+                <h2 style="color: var(--primary); margin-bottom: 0.5rem;">Checkout</h2>
+                <p style="color: var(--text-light); font-size: 0.875rem;">Please enter your details to complete the
+                    order.</p>
+            </div>
+            <form id="checkout-form" class="checkout-form">
+                <div class="form-group">
+                    <label for="c-name">Full Name</label>
+                    <input type="text" id="c-name" required placeholder="John Doe">
+                </div>
+                <div class="form-group">
+                    <label for="c-email">Email Address</label>
+                    <input type="email" id="c-email" required placeholder="john@example.com">
+                </div>
+                <div class="form-group">
+                    <label for="c-phone">Phone Number</label>
+                    <input type="tel" id="c-phone" required placeholder="+1 234 567 8900">
+                </div>
+                <div class="form-group">
+                    <label for="c-address">Delivery Address</label>
+                    <textarea id="c-address" required placeholder="123 Main St, City, Country" rows="3"></textarea>
+                </div>
+                <button type="submit" class="btn btn-primary btn-large" style="width: 100%; margin-top: 1rem;">Place
+                    Order</button>
+            </form>
+        </div>
+    </div>
+
+    <!-- Right Sliding Cart Drawer -->
+    <div class="cart-overlay" id="cart-overlay"></div>
+    <div class="cart-drawer" id="cart-drawer">
+        <div class="cart-header">
+            <h2>Your Cart</h2>
+            <button class="close-cart" id="close-cart"><i class='bx bx-x'></i></button>
+        </div>
+
+        <div class="cart-items" id="cart-items-container">
+            <!-- Items injected via JS -->
+            <div class="empty-cart-msg">Your cart is empty.</div>
+        </div>
+
+        <div class="cart-footer">
+            <div class="cart-summary">
+                <span>Subtotal</span>
+                <span id="cart-total" class="cart-total">$0.00</span>
+            </div>
+            <p class="tax-note">Taxes and shipping calculated at checkout</p>
+            <button class="btn btn-primary btn-checkout" id="checkout-btn">Checkout Now</button>
+            <button class="btn btn-outline" id="continue-shopping">Continue Shopping</button>
+        </div>
+    </div>
+
+    <!-- Floating WhatsApp Button -->
+    <a href="https://wa.me/1234567890" class="floating-whatsapp" target="_blank" aria-label="Chat with us on WhatsApp">
+        <i class='bx bxl-whatsapp'></i>
+        <span class="whatsapp-tooltip">Chat with us!</span>
+    </a>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
